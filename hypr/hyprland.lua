@@ -252,6 +252,7 @@ hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd("wl-bright set 0.70"))
 hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("playerctl play-pause"))
 hl.bind(mainMod .. " + ALT + Q", hl.dsp.exec_cmd("playerctl next"))
 hl.bind(mainMod .. " + TAB + Q", hl.dsp.exec_cmd("playerctl previous"))
+hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("~/.config/waybar/cava-toggle.sh")
 
 
 
